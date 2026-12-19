@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Celestial City Labs</title>
-<meta name="claude:search" content="Homepage for a creative software lab. A full-bleed golden city in the clouds opens the page, followed by sections on what it builds, how it works with clients, and how to get in touch. Deep night blue and gold, with classical display lettering. A business landing page or company website.">
+<meta name="claude:search" content="Homepage for an independent creative software lab. A full-bleed golden city in the clouds opens the page, followed by sections on what it builds, how it builds, and how to send in ideas. Deep night blue and gold, with classical display lettering. A business landing page or company website.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -81,52 +81,52 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
   </a>
   <ul>
     <li><a href="#about">About</a></li>
-    <li><a href="#build">What we build</a></li>
-    <li><a href="#process">How we work</a></li>
+    <li><a href="#build">What we make</a></li>
+    <li><a href="#process">How we build</a></li>
     <li><a href="#contact" class="btn p" style="min-height:40px;padding:0 18px;color:#1a1405">Contact</a></li>
   </ul>
 </nav>
 
 <header class="hero" id="top">
   <div class="wrap">
-    <h1>Software crafted with care</h1>
-    <p>Celestial City Labs is a creative software lab in Pinellas County, Florida. We dream up, design and build apps, websites and AI-powered tools, from the practical to the playful.</p>
+    <h1>Made with intention. Built to be great.</h1>
+    <p>Celestial City Labs is an independent creative lab in Pinellas County, Florida. We dream up, design and build our own apps, websites and AI-powered tools, from the practical to the playful.</p>
     <div class="btns">
-      <a class="btn p" href="#contact">Start a project</a>
-      <a class="btn s" href="#build">See what we build</a>
+      <a class="btn p" href="#build">See what we make</a>
+      <a class="btn s" href="#contact">Send us an idea</a>
     </div>
   </div>
 </header>
 
 <section class="band" id="about">
   <div class="wrap intro">
-    <h2>A small lab with big ideas</h2>
+    <h2>Creators first</h2>
     <div>
-      <p>We take ideas from a sketch to a working product. Some of what we make is useful, some of it is just fun, and all of it is built to be simple, polished and a pleasure to use.</p>
-      <p>Every project is built to last, documented so you understand it, and supported after launch.</p>
+      <p>We are not an agency. We build our own products, on our own terms, and take each one from a spark of an idea to something real in your hands.</p>
+      <p>Some of what we make is useful, some of it is just fun. All of it is made with care, sweated over in the details, and released only when it is worth your time.</p>
     </div>
   </div>
 </section>
 
 <section class="band build" id="build">
   <div class="wrap">
-    <h2>What we build</h2>
+    <h2>What we make</h2>
     <div class="cards" id="cards"></div>
   </div>
 </section>
 
 <section class="band" id="process">
   <div class="wrap">
-    <h2>How we work</h2>
+    <h2>How we build</h2>
     <div class="steps" id="steps"></div>
   </div>
 </section>
 
 <section class="band cta" id="contact">
   <div class="wrap">
-    <h2>Need something built with flair?</h2>
-    <p>Whether it's useful, bold or a little ridiculous, we'll help you build something with real personality. Tell us what you have in mind.</p>
-    <div class="btns"><a class="btn p" href="mailto:admin@celestialcitylabs.com">Email us</a></div>
+    <h2>Got an idea? Send it our way</h2>
+    <p>We read every idea that comes in, whether it's useful, bold or a little ridiculous. The best ones might just become our next build.</p>
+    <div class="btns"><a class="btn p" href="mailto:admin@celestialcitylabs.com">Send an idea</a></div>
     <p class="mail">admin@celestialcitylabs.com · Pinellas County, Florida</p>
   </div>
 </section>
@@ -146,18 +146,18 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
     ai:'<path d="M20 4l3.6 9.4L33 17l-9.4 3.6L20 30l-3.6-9.4L7 17l9.4-3.6z" fill="none" stroke="#e9b949" stroke-width="2.2" stroke-linejoin="round"/><circle cx="31" cy="31" r="3" fill="#ffd98a"/>'
   };
   const cards = [
-    ['app','Custom apps','Mobile and web apps, from quick utilities to playful experiments, taken from first sketch to app store.'],
-    ['web','Websites','Modern websites that make a strong first impression and are easy to keep current.'],
-    ['ai','AI-powered tools','Assistants, plugins and automations that save time, answer questions and add a little personality.']
+    ['app','Apps','Our own mobile and web apps, from everyday utilities to playful experiments with real personality.'],
+    ['web','Websites','Web experiences we design and run ourselves, built to be fast, beautiful and memorable.'],
+    ['ai','AI-powered tools','Assistants and plugins that put knowledge at hand, save time, and sometimes make you laugh.']
   ];
   document.getElementById('cards').innerHTML = cards.map(([i,t,d]) =>
     `<div class="card"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><h3>${t}</h3><p>${d}</p></div>`).join('');
 
   const steps = [
-    ['Listen','We learn the idea, who it is for and what it needs to do.'],
-    ['Plan','A clear scope, timeline and price before any code is written.'],
-    ['Build','Short cycles with regular previews so you see progress as it happens.'],
-    ['Launch and support','We ship it, train your team and stay on hand afterward.']
+    ['Start with a spark','Every build begins with an idea we cannot stop thinking about.'],
+    ['Design with intention','Every screen, word and detail has a reason to be there.'],
+    ['Craft without shortcuts','We build carefully, test hard and polish what most people skip.'],
+    ['Release and refine','We ship when it is ready, listen closely and keep making it better.']
   ];
   document.getElementById('steps').innerHTML = steps.map(([t,d],n) =>
     `<div class="step"><b>${n+1}</b><h3>${t}</h3><p>${d}</p></div>`).join('');
